@@ -1,3 +1,27 @@
+      :root {
+	 --accent:hsla(240, 65%, 50%, 1);
+	 --accent-secondary:hsla(240, 65%, 55%, 1);
+	 --accent-tertiary:hsla(240, 65%, 60%, 1);
+	 --accent-section:hsla(240, 65%, 60%, 1);
+	 --accent-light:hsla(240, 65%, 85%, 1);
+	 --accent-dark:hsla(240, 65%, 35%, 1);
+	 --input:#eeeeee;
+     --input-text:#111111;
+     --section-text:#eeeeee;
+	 --bg:#eeeeee;
+	 --text:#111111;
+	 --link:#7AC6FF;
+	 --link-hover:#6ACBEC;
+	 --link-disabled:#7AC6FF07;
+	 --container-bg:#ffffff;
+	 --container-text:#111111;
+	 --footer-bg:#eeeeee;
+	 --footer-text:#111111;
+     --theme-image:url('https://gaiawindwave90.github.io/img/icons/moon.svg');
+  /* Add other variables */
+      }
+
+
     :root[accent-theme="gaia-blue"] {
 	 --accent:hsla(240, 65%, 50%, 1);
 	 --accent-secondary:hsla(240, 65%, 55%, 1);
@@ -5,9 +29,6 @@
 	 --accent-section:hsla(240, 65%, 60%, 1);
 	 --accent-light:hsla(240, 65%, 85%, 1);
 	 --accent-dark:hsla(240, 65%, 35%, 1);
-     --accent-link:hsla(240, 100%, 50%, 1);
-     --accent-link-hover:hsla(240, 100%, 85%, 1);
-     --accent-link-disabled:hsla(240, 100%, 50%, 0.5);
   /* Add other variables */
 }
 
@@ -18,9 +39,6 @@
 	 --accent-section:hsla(360, 65%, 60%, 1);
 	 --accent-light:hsla(360, 65%, 85%, 1);
 	 --accent-dark:hsla(360, 65%, 35%, 1);
-     --accent-link:hsla(360, 100%, 50%, 1);
-     --accent-link-hover:hsla(360, 100%, 85%, 1);
-     --accent-link-disabled:hsla(360, 100%, 50%, 0.5);
   /* Add other variables */
 }
 
@@ -31,9 +49,6 @@
 	 --accent-section:hsla(135, 65%, 60%, 1);
 	 --accent-light:hsla(135, 65%, 85%, 1);
 	 --accent-dark:hsla(135, 65%, 35%, 1);
-     --accent-link:hsla(135, 100%, 50%, 1);
-     --accent-link-hover:hsla(135, 100%, 85%, 1);
-     --accent-link-disabled:hsla(135, 100%, 50%, 0.5);
   /* Add other variables */
 }
 
@@ -41,13 +56,9 @@
     :root[gui-theme="light"] {
 	 --bg:#eeeeee;
 	 --text:#111111;
-	 --link:var(--accent-link);
-	 --link-disabled:var(--accent-link-disabled);
 	 --container-bg:#ffffff;
 	 --container-text:#111111;
      --section-text:#eeeeee;
-	 --accent-link:var(--accent-link);
-	 --accent-link-disabled:var(--accent-link-disabled);
 	 --footer-bg:var(--accent-light);
 	 --footer-text:#111111;
 	 --theme-image:url('https://gaiawindwave90.github.io/img/icons/moon.svg');
@@ -57,30 +68,22 @@
     :root[gui-theme="dark"] {
 	 --bg:#262626;
 	 --text:#eeeeee;
-	 --link:var(--accent-link);
-	 --link-disabled:var(--accent-link-disabled);
 	 --container-bg:#353535;
 	 --container-text:#ffffff;
      --section-text:#eeeeee;
      --footer-bg:var(--accent-dark);
      --footer-text:#eeeeee;
-	 --accent-link:var(--accent-link);
-	 --accent-link-disabled:var(--accent-link-disabled);
   /* Override variables */
 }
 
     :root[gui-theme="midnight"] {
 	 --bg:#000000;
 	 --text:#ffffff;
-	 --link:var(--accent-link);
-	 --link-disabled:var(--accent-link-disabled);
 	 --container-bg:#111111;
 	 --container-text:#ffffff;
      --section-text:#ffffff;
      --footer-bg:var(--accent-dark);
      --footer-text:#ffffff;
-	 --accent-link:var(--accent-link);
-	 --accent-link-disabled:var(--accent-link-disabled);
   /* Override variables */
 }
 
@@ -199,9 +202,10 @@ section {
     flex-wrap: wrap;
     justify-content: center;
 }
-
+  
   
   .nav-link.disabled,.nav-link:disabled{
+					color:var(--link-disabled);
 					pointer-events:none;
 					cursor:default
 					}
