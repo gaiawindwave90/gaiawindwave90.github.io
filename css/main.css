@@ -148,7 +148,7 @@
   }
   
       .bg-menu a:hover{ 
-    color: var(--accent-link-hover);
+    color: var(--link-hover);
   }
   
     .bg-jumbotron { 
