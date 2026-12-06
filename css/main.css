@@ -18,7 +18,7 @@
 	 --link-disabled:#68DEFF05;
 	 --container-bg:#ffffff;
 	 --container-text:#111111;
-	 --footer-bg:#eeeeee;
+	 --footer-bg:hsla(240, 65%, 85%, 1);
 	 --footer-text:#111111;
      --theme-image:url('https://gaiawindwave90.github.io/img/icons/moon.svg');
   /* Add other variables */
