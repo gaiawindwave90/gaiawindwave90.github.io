@@ -35,6 +35,9 @@
      --accent-link:hsla(240, 100%, 50%, 1);
      --accent-link-hover:hsla(240, 100%, 85%, 1);
      --accent-link-disabled:hsla(240, 100%, 50%, 0.5);
+	 --link:#68DEFF;
+	 --link-hover:#9CD7FF;
+	 --link-disabled:#68DEFF05;
   /* Add other variables */
 }
 
@@ -48,6 +51,9 @@
      --accent-link:hsla(360, 100%, 50%, 1);
      --accent-link-hover:hsla(360, 100%, 85%, 1);
      --accent-link-disabled:hsla(360, 100%, 50%, 0.5);
+	 --link:#FF686B;
+	 --link-hover:#FF9C9D;
+	 --link-disabled:#FF686B05;
   /* Add other variables */
 }
 
@@ -62,6 +68,9 @@
      --accent-link:hsla(135, 100%, 50%, 1);
      --accent-link-hover:hsla(135, 100%, 85%, 1);
      --accent-link-disabled:hsla(135, 100%, 50%, 0.5);
+	 --link:#68FF70;
+	 --link-hover:#A3FFA8;
+	 --link-disabled:#68FF7005;
   /* Add other variables */
 }
 
