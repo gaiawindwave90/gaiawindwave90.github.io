@@ -25,7 +25,7 @@
       }
 
 
-[accent-theme="gaia-blue"] {
+    :root[accent-theme="gaia-blue"] {
 	 --accent:hsla(240, 65%, 50%, 1);
 	 --accent-secondary:hsla(240, 65%, 55%, 1);
 	 --accent-tertiary:hsla(240, 65%, 60%, 1);
@@ -38,7 +38,7 @@
   /* Add other variables */
 }
 
-[accent-theme="gaia-red"] {
+    :root[accent-theme="gaia-red"] {
 	 --accent:hsla(360, 65%, 50%, 1);
 	 --accent-secondary:hsla(360, 65%, 55%, 1);
 	 --accent-tertiary:hsla(360, 65%, 60%, 1);
@@ -51,8 +51,21 @@
   /* Add other variables */
 }
 
+    :root[accent-theme="gaia-green"] {
+	 --accent:hsla(135, 65%, 50%, 1);
+	 --accent-secondary:hsla(135, 65%, 55%, 1);
+	 --accent-tertiary:hsla(135, 65%, 60%, 1);
+	 --accent-section:hsla(135, 65%, 60%, 1);
+	 --accent-light:hsla(135, 65%, 85%, 1);
+	 --accent-dark:hsla(135, 65%, 35%, 1);
+     --accent-link:hsla(135, 100%, 50%, 1);
+     --accent-link-hover:hsla(135, 100%, 85%, 1);
+     --accent-link-disabled:hsla(135, 100%, 50%, 0.5);
+  /* Add other variables */
+}
 
-[gui-theme="light"] {
+
+    :root[gui-theme="light"] {
 	 --bg:#eeeeee;
 	 --text:#111111;
 	 --link:var(--accent-link);
@@ -68,7 +81,7 @@
   /* Add other variables */
 }
 
-[gui-theme="dark"] {
+    :root[gui-theme="dark"] {
 	 --bg:#262626;
 	 --text:#eeeeee;
 	 --link:var(--accent-link);
@@ -84,7 +97,7 @@
   /* Override variables */
 }
 
-[gui-theme="midnight"] {
+    :root[gui-theme="midnight"] {
 	 --bg:#000000;
 	 --text:#ffffff;
 	 --link:var(--accent-link);
