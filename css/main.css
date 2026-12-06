@@ -69,13 +69,9 @@
     :root[gui-theme="light"] {
 	 --bg:#eeeeee;
 	 --text:#111111;
-	 --link:var(--accent-link);
-	 --link-disabled:var(--accent-link-disabled);
 	 --container-bg:#ffffff;
 	 --container-text:#111111;
      --section-text:#eeeeee;
-	 --accent-link:var(--accent-link);
-	 --accent-link-disabled:var(--accent-link-disabled);
 	 --footer-bg:var(--accent-light);
 	 --footer-text:#111111;
 	 --theme-image:url('https://gaiawindwave90.github.io/img/icons/moon.svg');
@@ -85,15 +81,11 @@
     :root[gui-theme="dark"] {
 	 --bg:#262626;
 	 --text:#eeeeee;
-	 --link:var(--accent-link);
-	 --link-disabled:var(--accent-link-disabled);
 	 --container-bg:#353535;
 	 --container-text:#ffffff;
      --section-text:#eeeeee;
      --footer-bg:var(--accent-dark);
      --footer-text:#eeeeee;
-	 --accent-link:var(--accent-link);
-	 --accent-link-disabled:var(--accent-link-disabled);
      --theme-image:url('https://gaiawindwave90.github.io/img/icons/sun.svg');
   /* Override variables */
 }
@@ -101,15 +93,11 @@
     :root[gui-theme="midnight"] {
 	 --bg:#000000;
 	 --text:#ffffff;
-	 --link:var(--accent-link);
-	 --link-disabled:var(--accent-link-disabled);
 	 --container-bg:#111111;
 	 --container-text:#ffffff;
      --section-text:#ffffff;
      --footer-bg:var(--accent-dark);
      --footer-text:#ffffff;
-	 --accent-link:var(--accent-link);
-	 --accent-link-disabled:var(--accent-link-disabled);
      --theme-image:url('https://gaiawindwave90.github.io/img/icons/sun.svg');
   /* Override variables */
 }
