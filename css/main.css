@@ -113,6 +113,10 @@
   /* Override variables */
 }
 
+.lucide {
+  filter: brightness(0) invert(100%);
+}
+
 .searchinput { 
     background-color: var(--input); /* ??? */
     color: var(--input-text);
