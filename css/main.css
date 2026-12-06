@@ -229,7 +229,7 @@ section {
   
   
   .nav-link.disabled,.nav-link:disabled{
-					color:var(--link);
+					color:var(--link-disabled);
 					pointer-events:none;
 					cursor:default
 					}
