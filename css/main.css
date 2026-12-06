@@ -13,9 +13,9 @@
      --section-text:#eeeeee;
 	 --bg:#eeeeee;
 	 --text:#111111;
-	 --link:#2A24EC;
-	 --link-hover:#6ACBEC;
-	 --link-disabled:rgba(42 36 236 / 0.36);
+	 --link:#68DEFF;
+	 --link-hover:#9CD7FF;
+	 --link-disabled:rgba(104 222 255 / 0.36);
 	 --container-bg:#ffffff;
 	 --container-text:#111111;
 	 --footer-bg:#eeeeee;
@@ -50,6 +50,7 @@
      --accent-link-disabled:hsla(360, 100%, 50%, 0.5);
   /* Add other variables */
 }
+
 
     :root[accent-theme="gaia-green"] {
 	 --accent:hsla(135, 65%, 50%, 1);
@@ -93,6 +94,7 @@
      --footer-text:#eeeeee;
 	 --accent-link:var(--accent-link);
 	 --accent-link-disabled:var(--accent-link-disabled);
+     --theme-image:url('https://gaiawindwave90.github.io/img/icons/sun.svg');
   /* Override variables */
 }
 
@@ -108,11 +110,8 @@
      --footer-text:#ffffff;
 	 --accent-link:var(--accent-link);
 	 --accent-link-disabled:var(--accent-link-disabled);
+     --theme-image:url('https://gaiawindwave90.github.io/img/icons/sun.svg');
   /* Override variables */
-}
-
-.lucide {
-  filter: brightness(0) invert(100%);
 }
 
 .searchinput { 
@@ -269,6 +268,11 @@ section {
             transform: scale(1); /* Return to regular size when not hovered */
         }
   
+  
+   #theme-toggle::before {
+  content: var(--theme-image);
+  color: white;
+  }
     
     /* Set height of the grid so .sidenav can be 100% (adjust as needed) */
     .row.content {height: auto}
