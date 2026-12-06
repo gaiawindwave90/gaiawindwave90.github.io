@@ -199,6 +199,10 @@ section {
     flex-wrap: wrap;
     justify-content: center;
 }
+
+  .nav-link{
+color:var(--link);
+}
   
   
   .nav-link.disabled,.nav-link:disabled{
