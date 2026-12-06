@@ -195,6 +195,7 @@
 .bg-container {
   background-color: var(--container-bg);
   color: var(--container-text);
+  height: auto;
 }
 
    .bg-menu { 
