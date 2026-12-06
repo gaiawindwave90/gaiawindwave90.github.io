@@ -93,7 +93,6 @@
      --footer-text:#eeeeee;
 	 --accent-link:var(--accent-link);
 	 --accent-link-disabled:var(--accent-link-disabled);
-     --theme-image:url('https://gaiawindwave90.github.io/img/icons/sun.svg');
   /* Override variables */
 }
 
@@ -109,7 +108,6 @@
      --footer-text:#ffffff;
 	 --accent-link:var(--accent-link);
 	 --accent-link-disabled:var(--accent-link-disabled);
-     --theme-image:url('https://gaiawindwave90.github.io/img/icons/sun.svg');
   /* Override variables */
 }
 
@@ -271,11 +269,6 @@ section {
             transform: scale(1); /* Return to regular size when not hovered */
         }
   
-  
-   #theme-toggle::before {
-  content: var(--theme-image);
-  color: white;
-  }
     
     /* Set height of the grid so .sidenav can be 100% (adjust as needed) */
     .row.content {height: auto}
