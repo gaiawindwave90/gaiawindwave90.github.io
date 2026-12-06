@@ -1,10 +1,8 @@
-      :root {
+      :root, [data-theme="gaia-blue"] {
 	 --accent:hsla(240, 65%, 50%, 1);
 	 --accent-secondary:hsla(240, 65%, 55%, 1);
 	 --accent-tertiary:hsla(240, 65%, 60%, 1);
 	 --accent-section:hsla(240, 65%, 60%, 1);
-	 --accent-light:hsla(240, 65%, 85%, 1);
-	 --accent-dark:hsla(240, 65%, 35%, 1);
      --accent-link:hsla(240, 100%, 50%, 1);
      --accent-link-hover:hsla(240, 100%, 85%, 1);
      --accent-link-disabled:hsla(240, 100%, 50%, 0.5);
@@ -20,99 +18,148 @@
 	 --container-text:#111111;
 	 --footer-bg:hsla(240, 65%, 85%, 1);
 	 --footer-text:#111111;
-     --theme-image:url('https://gaiawindwave90.github.io/img/icons/moon.svg');
   /* Add other variables */
       }
 
 
-    :root[accent-theme="gaia-blue"] {
+      :root, [data-theme="gaia-blue-dark"] {
 	 --accent:hsla(240, 65%, 50%, 1);
 	 --accent-secondary:hsla(240, 65%, 55%, 1);
 	 --accent-tertiary:hsla(240, 65%, 60%, 1);
 	 --accent-section:hsla(240, 65%, 60%, 1);
-	 --accent-light:hsla(240, 65%, 85%, 1);
-	 --accent-dark:hsla(240, 65%, 35%, 1);
      --accent-link:hsla(240, 100%, 50%, 1);
      --accent-link-hover:hsla(240, 100%, 85%, 1);
      --accent-link-disabled:hsla(240, 100%, 50%, 0.5);
+	 --input:#eeeeee;
+     --input-text:#111111;
+     --section-text:#eeeeee;
+	 --bg:#262626;
+	 --text:#eeeeee;
 	 --link:#68DEFF;
 	 --link-hover:#9CD7FF;
 	 --link-disabled:#68DEFF05;
-	 --footer-bg:hsla(240, 65%, 85%, 1);
+	 --container-bg:#353535;
+	 --container-text:#ffffff;
+	 --footer-bg:hsla(240, 65%, 35%, 1);
+	 --footer-text:#eeeeee;
   /* Add other variables */
 }
 
-    :root[accent-theme="gaia-red"] {
+      :root, [data-theme="midnight-blue"] {
+	 --accent:#001fa2;
+	 --accent-secondary:#001f84;
+	 --accent-tertiary:#001f6e;
+	 --accent-section:#001fb0;
+     --accent-link:#0063b0;
+     --accent-link-hover:#007cd6;
+     --accent-link-disabled:#0063b005;
+	 --input:#ffffff;
+     --input-text:#111111;
+     --section-text:#ffffff;
+	 --bg:#000000;
+	 --text:#ffffff;
+	 --link:#68DEFF;
+	 --link-hover:#9CD7FF;
+	 --link-disabled:#68DEFF05;
+	 --container-bg:#111111;
+	 --container-text:#ffffff;
+	 --footer-bg:hsla(240, 65%, 35%, 1);
+	 --footer-text:#ffffff;
+}
+
+      :root, [data-theme="gaia-red"] {
 	 --accent:hsla(360, 65%, 50%, 1);
 	 --accent-secondary:hsla(360, 65%, 55%, 1);
 	 --accent-tertiary:hsla(360, 65%, 60%, 1);
 	 --accent-section:hsla(360, 65%, 60%, 1);
-	 --accent-light:hsla(360, 65%, 85%, 1);
-	 --accent-dark:hsla(360, 65%, 35%, 1);
      --accent-link:hsla(360, 100%, 50%, 1);
      --accent-link-hover:hsla(360, 100%, 85%, 1);
      --accent-link-disabled:hsla(360, 100%, 50%, 0.5);
+	 --input:#eeeeee;
+     --input-text:#111111;
+     --section-text:#eeeeee;
+	 --bg:#eeeeee;
+	 --text:#111111;
 	 --link:#FF686B;
 	 --link-hover:#FF9C9D;
 	 --link-disabled:#FF686B05;
+	 --container-bg:#ffffff;
+	 --container-text:#111111;
 	 --footer-bg:hsla(360, 65%, 85%, 1);
+	 --footer-text:#111111;
+  /* Add other variables */
+      }
+
+      :root, [data-theme="gaia-red-dark"] {
+	 --accent:hsla(360, 65%, 50%, 1);
+	 --accent-secondary:hsla(360, 65%, 55%, 1);
+	 --accent-tertiary:hsla(360, 65%, 60%, 1);
+	 --accent-section:hsla(360, 65%, 60%, 1);
+     --accent-link:hsla(360, 100%, 50%, 1);
+     --accent-link-hover:hsla(360, 100%, 85%, 1);
+     --accent-link-disabled:hsla(360, 100%, 50%, 0.5);
+	 --input:#eeeeee;
+     --input-text:#111111;
+     --section-text:#eeeeee;
+	 --bg:#262626;
+	 --text:#eeeeee;
+	 --link:#FF686B;
+	 --link-hover:#FF9C9D;
+	 --link-disabled:#FF686B05;
+	 --container-bg:#353535;
+	 --container-text:#ffffff;
+	 --footer-bg:hsla(360, 65%, 35%, 1);
+	 --footer-text:#eeeeee;
   /* Add other variables */
 }
 
 
-    :root[accent-theme="gaia-green"] {
+      :root, [data-theme="gaia-green"] {
 	 --accent:hsla(135, 65%, 50%, 1);
 	 --accent-secondary:hsla(135, 65%, 55%, 1);
 	 --accent-tertiary:hsla(135, 65%, 60%, 1);
 	 --accent-section:hsla(135, 65%, 60%, 1);
-	 --accent-light:hsla(135, 65%, 85%, 1);
-	 --accent-dark:hsla(135, 65%, 35%, 1);
-     --accent-link:hsla(135, 100%, 30%, 1);
-     --accent-link-hover:hsla(135, 100%, 65%, 1);
-     --accent-link-disabled:hsla(135, 100%, 30%, 0.5);
+     --accent-link:hsla(135, 100%, 50%, 1);
+     --accent-link-hover:hsla(135, 100%, 85%, 1);
+     --accent-link-disabled:hsla(135, 100%, 50%, 0.5);
+	 --input:#eeeeee;
+     --input-text:#111111;
+     --section-text:#eeeeee;
+	 --bg:#eeeeee;
+	 --text:#111111;
 	 --link:#68FF70;
 	 --link-hover:#A3FFA8;
 	 --link-disabled:#68FF7005;
-	 --footer-bg:hsla(135, 65%, 85%, 1);
-  /* Add other variables */
-}
-
-
-    :root[gui-theme="light"] {
-	 --bg:#eeeeee;
-	 --text:#111111;
 	 --container-bg:#ffffff;
 	 --container-text:#111111;
-     --section-text:#eeeeee;
-	 --footer-bg:var(--accent-light);
+	 --footer-bg:hsla(135, 65%, 85%, 1);
 	 --footer-text:#111111;
-	 --theme-image:url('https://gaiawindwave90.github.io/img/icons/moon.svg');
+  /* Add other variables */
+      }
+
+      :root, [data-theme="gaia-green-dark"] {
+	 --accent:hsla(135, 65%, 50%, 1);
+	 --accent-secondary:hsla(135, 65%, 55%, 1);
+	 --accent-tertiary:hsla(135, 65%, 60%, 1);
+	 --accent-section:hsla(135, 65%, 60%, 1);
+     --accent-link:hsla(135, 100%, 50%, 1);
+     --accent-link-hover:hsla(135, 100%, 85%, 1);
+     --accent-link-disabled:hsla(135, 100%, 50%, 0.5);
+	 --input:#eeeeee;
+     --input-text:#111111;
+     --section-text:#eeeeee;
+	 --bg:#262626;
+	 --text:#eeeeee;
+	 --link:#68FF70;
+	 --link-hover:#A3FFA8;
+	 --link-disabled:#68FF7005;
+	 --container-bg:#353535;
+	 --container-text:#ffffff;
+	 --footer-bg:hsla(135, 65%, 35%, 1);
+	 --footer-text:#eeeeee;
   /* Add other variables */
 }
 
-    :root[gui-theme="dark"] {
-	 --bg:#262626;
-	 --text:#eeeeee;
-	 --container-bg:#353535;
-	 --container-text:#ffffff;
-     --section-text:#eeeeee;
-     --footer-bg:var(--accent-dark);
-     --footer-text:#eeeeee;
-     --theme-image:url('https://gaiawindwave90.github.io/img/icons/sun.svg');
-  /* Override variables */
-}
-
-    :root[gui-theme="midnight"] {
-	 --bg:#000000;
-	 --text:#ffffff;
-	 --container-bg:#111111;
-	 --container-text:#ffffff;
-     --section-text:#ffffff;
-     --footer-bg:var(--accent-dark);
-     --footer-text:#ffffff;
-     --theme-image:url('https://gaiawindwave90.github.io/img/icons/sun.svg');
-  /* Override variables */
-}
 
 .searchinput { 
     background-color: var(--input); /* ??? */
