@@ -65,9 +65,9 @@
 	 --accent-section:hsla(135, 65%, 60%, 1);
 	 --accent-light:hsla(135, 65%, 85%, 1);
 	 --accent-dark:hsla(135, 65%, 35%, 1);
-     --accent-link:hsla(135, 100%, 50%, 1);
-     --accent-link-hover:hsla(135, 100%, 85%, 1);
-     --accent-link-disabled:hsla(135, 100%, 50%, 0.5);
+     --accent-link:hsla(135, 100%, 30%, 1);
+     --accent-link-hover:hsla(135, 100%, 65%, 1);
+     --accent-link-disabled:hsla(135, 100%, 30%, 0.5);
 	 --link:#68FF70;
 	 --link-hover:#A3FFA8;
 	 --link-disabled:#68FF7005;
