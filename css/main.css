@@ -38,6 +38,7 @@
 	 --link:#68DEFF;
 	 --link-hover:#9CD7FF;
 	 --link-disabled:#68DEFF05;
+	 --footer-bg:hsla(240, 65%, 85%, 1);
   /* Add other variables */
 }
 
@@ -54,6 +55,7 @@
 	 --link:#FF686B;
 	 --link-hover:#FF9C9D;
 	 --link-disabled:#FF686B05;
+	 --footer-bg:hsla(360, 65%, 85%, 1);
   /* Add other variables */
 }
 
@@ -71,6 +73,7 @@
 	 --link:#68FF70;
 	 --link-hover:#A3FFA8;
 	 --link-disabled:#68FF7005;
+	 --footer-bg:hsla(135, 65%, 85%, 1);
   /* Add other variables */
 }
 
