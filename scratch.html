@@ -20,49 +20,7 @@
   <h1>You must enable Javascript to view the page.</h1>
 </noscript>
 
-  <nav class="navbar navbar-expand-sm bg-menu">
-  <div class="container-fluid justify-content-center text-white">
-    <ul class="navbar-nav">
-      <li class="nav-item">
-        <a class="nav-link imageIcon" href="https://gaiawindwave90.github.io/"><img src="https://gaiawindwave90.github.io/img/logos/logo.png" alt="logo" width="70"/></a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link disabled" href="#"><i class="fa-regular fa-image"></i>Pictures</a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link disabled" href="#"><i class="fa-regular fa-book"></i>Writings</a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link" href="https://gaiawindwave90.github.io/memes.html"><i class="fa-regular fa-face-grin-squint"></i>Memes</a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link" href="https://gaiawindwave90.github.io/scratch.html"><i class="fa-regular fa-cubes-stacked"></i>Scratch Projects</a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link disabled" href="#"><i class="fa-regular fa-star"></i>Others</a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link" href="https://gaiawindwave90.github.io/GaiaMod/"><i class="fa-regular fa-plus"></i>GaiaMod</a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link" href="https://github.com/gaiawindwave90/gaiawindwave90.github.io"><i class="fa-brands fa-github"></i>GitHub</a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link" href="https://discord.gg/fFnNT8RGav"><i class="fa-brands fa-discord"></i>Discord Server</a>
-      </li>
-       <li class="nav-item">
-        <a class="nav-link" href="#"><i id="theme-toggle"></i></a>
-      </li>
-
-   <!-- Search Form -->
-    <form class="d-flex justify-content-end" action="javascript:redirect()" method="get">
-      <input id="search" class="ms-auto form-control me-2 searchinput" type="search" name="q" placeholder="Search Projects on PM..." aria-label="Search">
-      <button class="btn btn-primary" type="submit">Search</button>
-    </form>      
-    </ul>
-  </div>
-</nav>
-
+ <div id="GaiaNav"></div>
 
 <div class="container-fluid">    
   <div class="row content">
@@ -130,6 +88,19 @@
   </div>  
     </div>
 	
+<div class="col-sm-2 sidenav text-center">
+    <h4 class="mt-4">Choose a theme</h4>
+  <select id="theme-select">
+    <option value="gaia-blue">Gaia Blue</option>
+    <option value="gaia-blue-dark">Gaia Blue Dark</option>
+    <option value="midnight-blue">Midnight Blue</option>
+    <option value="gaia-red">Gaia Red</option>
+    <option value="gaia-red-dark">Gaia Red Dark</option>
+    <option value="gaia-green">Gaia Green</option>
+    <option value="gaia-green-dark">Gaia Green Dark</option>
+  </select>
+    </div>
+	
   </div>
 </div>
 <!-- Footer -->
@@ -158,6 +129,7 @@ class="inspiration-tw" href="https://turbowarp.org/">TurboWarp</a>. Bootstrap 5 
 </footer>
 <script src="https://gaiawindwave90.github.io/js/main.js">
 </script>
+<script src="https://gaiawindwave90.github.io/js/navbar.js"></script>
 
 <!-- Elfsight Age Verification | Untitled Age Verification -->
 <script src="https://elfsightcdn.com/platform.js" async></script>
